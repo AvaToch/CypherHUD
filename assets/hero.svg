@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="900"
+     height="220"
+     viewBox="0 0 900 220"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">CypherHUD</title>
+
+    <desc id="description">
+        Voice AI Assistant and Desktop Overlay for Windows by AvaToch
+    </desc>
+
+    <defs>
+
+        <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#121215"/>
+            <stop offset="55%" stop-color="#09090b"/>
+            <stop offset="100%" stop-color="#151518"/>
+        </linearGradient>
+
+        <radialGradient id="light">
+            <stop offset="0%" stop-color="#f4f4f5" stop-opacity=".08"/>
+            <stop offset="100%" stop-color="#f4f4f5" stop-opacity="0"/>
+        </radialGradient>
+
+        <radialGradient id="core">
+            <stop offset="0%" stop-color="#f4f4f5" stop-opacity=".22"/>
+            <stop offset="65%" stop-color="#71717a" stop-opacity=".08"/>
+            <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+        </radialGradient>
+
+        <linearGradient id="edge">
+            <stop offset="0%" stop-color="#27272a"/>
+            <stop offset="50%" stop-color="#71717a"/>
+            <stop offset="100%" stop-color="#27272a"/>
+        </linearGradient>
+
+        <pattern id="grid"
+                 width="28"
+                 height="28"
+                 patternUnits="userSpaceOnUse">
+
+            <path d="M28 0H0V28"
+                  fill="none"
+                  stroke="#a1a1aa"
+                  stroke-opacity=".055"/>
+
+        </pattern>
+
+        <clipPath id="frame">
+            <rect x="1" y="1" width="898" height="218" rx="24"/>
+        </clipPath>
+
+        <style>
+            .sans {
+                font-family: "Segoe UI", Arial, sans-serif;
+            }
+
+            .mono {
+                font-family: Consolas, "Courier New", monospace;
+            }
+
+            .stars {
+                animation: drift 14s ease-in-out infinite alternate;
+            }
+
+            .stars-alt {
+                animation: driftAlt 17s ease-in-out infinite alternate;
+            }
+
+            .twinkle {
+                animation: twinkle 3.5s ease-in-out infinite;
+            }
+
+            .twinkle-alt {
+                animation: twinkle 5s ease-in-out infinite reverse;
+            }
+
+            .ring {
+                transform-origin: 706px 108px;
+                animation: rotate 24s linear infinite;
+            }
+
+            .ring-alt {
+                transform-origin: 706px 108px;
+                animation: rotate 16s linear infinite reverse;
+            }
+
+            .scanner {
+                transform-origin: 706px 108px;
+                animation: rotate 8s linear infinite;
+            }
+
+            .core {
+                transform-origin: 706px 108px;
+                animation: breathe 3.6s ease-in-out infinite;
+            }
+
+            .voice {
+                transform-box: fill-box;
+                transform-origin: center;
+                animation: voice 2s ease-in-out infinite;
+            }
+
+            .v2 { animation-delay: -.5s; }
+            .v3 { animation-delay: -1s; }
+            .v4 { animation-delay: -1.5s; }
+
+            @keyframes drift {
+                from { transform: translate(0, 0); }
+                to { transform: translate(12px, -7px); }
+            }
+
+            @keyframes driftAlt {
+                from { transform: translate(0, 0); }
+                to { transform: translate(-9px, 8px); }
+            }
+
+            @keyframes twinkle {
+                0%, 100% { opacity: .25; }
+                50% { opacity: 1; }
+            }
+
+            @keyframes rotate {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+
+            @keyframes breathe {
+                0%, 100% { transform: scale(.88); opacity: .6; }
+                50% { transform: scale(1.08); opacity: 1; }
+            }
+
+            @keyframes voice {
+                0%, 100% { transform: scaleY(.5); }
+                50% { transform: scaleY(1); }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                * { animation: none !important; }
+            }
+        </style>
+
+    </defs>
+
+    <g clip-path="url(#frame)">
+
+        <rect width="900" height="220" fill="url(#background)"/>
+        <rect width="900" height="220" fill="url(#grid)"/>
+
+        <ellipse cx="706" cy="108"
+                 rx="310" ry="190"
+                 fill="url(#light)"/>
+
+        <g class="stars">
+
+            <g fill="none"
+               stroke="#a1a1aa"
+               stroke-width=".7"
+               opacity=".23">
+
+                <path d="M-15 59L36 18L104 29L161 8L214 25"/>
+                <path d="M104 29L129 56L183 37"/>
+                <path d="M351 24L414 48L477 17L532 54L590 29"/>
+                <path d="M414 48L455 83L532 54"/>
+                <path d="M749 20L810 43L865 15L920 35"/>
+
+            </g>
+
+            <g fill="#a1a1aa">
+
+                <circle cx="36" cy="18" r="1.5"/>
+                <circle cx="104" cy="29" r="1.8"/>
+                <circle cx="161" cy="8" r="1.3"/>
+                <circle cx="214" cy="25" r="1.5"/>
+
+                <circle cx="351" cy="24" r="1.5"/>
+                <circle cx="414" cy="48" r="1.7"/>
+                <circle cx="477" cy="17" r="1.5"/>
+                <circle cx="532" cy="54" r="1.7"/>
+                <circle cx="590" cy="29" r="1.4"/>
+
+                <circle cx="749" cy="20" r="1.5"/>
+                <circle cx="810" cy="43" r="1.7"/>
+                <circle cx="865" cy="15" r="1.5"/>
+
+            </g>
+
+        </g>
+
+        <g class="stars-alt"
+           fill="none"
+           stroke="#71717a"
+           stroke-width=".8"
+           opacity=".4">
+
+            <path d="M-10 178L51 199L111 177L166 208L231 184"/>
+            <path d="M386 212L450 178L509 198L557 176L621 206"/>
+            <path d="M743 213L805 180L862 197L917 163"/>
+
+        </g>
+
+        <g class="twinkle" fill="#f4f4f5">
+            <circle cx="111" cy="177" r="1.8"/>
+            <circle cx="455" cy="83" r="1.6"/>
+            <circle cx="805" cy="180" r="1.8"/>
+            <circle cx="477" cy="17" r="1.7"/>
+        </g>
+
+        <g class="twinkle-alt" fill="#a1a1aa">
+            <circle cx="307" cy="54" r="1.5"/>
+            <circle cx="386" cy="212" r="1.6"/>
+            <circle cx="509" cy="198" r="1.4"/>
+            <circle cx="860" cy="79" r="1.7"/>
+        </g>
+
+        <!-- Status badge -->
+
+        <rect x="44" y="32"
+              width="222" height="28" rx="9"
+              fill="#121215"
+              stroke="#3f3f46"/>
+
+        <circle cx="60" cy="46" r="3"
+                fill="#f4f4f5"
+                class="twinkle"/>
+
+        <text x="72" y="50"
+              fill="#a1a1aa"
+              font-size="11"
+              letter-spacing="1.1"
+              class="mono">AVATOCH.DEV • WINDOWS X64</text>
+
+        <!-- Typography -->
+
+        <text x="42" y="124"
+              fill="#f4f4f5"
+              font-size="62"
+              font-weight="700"
+              letter-spacing="-3"
+              class="sans">CypherHUD</text>
+
+        <text x="45" y="157"
+              fill="#a1a1aa"
+              font-size="17"
+              class="sans">Voice AI Assistant &amp; Desktop Overlay for Windows</text>
+
+        <text x="45" y="188"
+              fill="#71717a"
+              font-size="11"
+              letter-spacing="1.5"
+              class="mono">VOSK / GEMINI LIVE / DESKTOP HUD</text>
+
+        <!-- HUD -->
+
+        <g fill="none">
+
+            <circle cx="706" cy="108" r="83"
+                    stroke="#27272a"/>
+
+            <circle cx="706" cy="108" r="73"
+                    stroke="#3f3f46"/>
+
+            <circle cx="706" cy="108" r="64"
+                    stroke="#71717a"
+                    stroke-dasharray="1 6"
+                    class="ring"/>
+
+            <circle cx="706" cy="108" r="54"
+                    stroke="#a1a1aa"
+                    stroke-width="1.4"
+                    stroke-dasharray="55 23 15 45"
+                    class="ring-alt"/>
+
+            <circle cx="706" cy="108" r="43"
+                    stroke="#52525b"/>
+
+            <circle cx="706" cy="108" r="35"
+                    fill="#121215"
+                    stroke="#71717a"/>
+
+        </g>
+
+        <circle cx="706" cy="108" r="55"
+                fill="url(#core)"
+                class="core"/>
+
+        <g class="scanner">
+
+            <path d="M706 54V35"
+                  stroke="#f4f4f5"
+                  stroke-width="1.5"/>
+
+            <circle cx="706" cy="35" r="3"
+                    fill="#f4f4f5"/>
+
+            <path d="M706 162V181"
+                  stroke="#71717a"/>
+
+        </g>
+
+        <!-- Voice indicator -->
+
+        <g fill="#f4f4f5">
+
+            <rect class="voice"
+                  x="687" y="102"
+                  width="4" height="12" rx="2"/>
+
+            <rect class="voice v2"
+                  x="695" y="96"
+                  width="4" height="24" rx="2"/>
+
+            <rect class="voice v3"
+                  x="703" y="90"
+                  width="4" height="36" rx="2"/>
+
+            <rect class="voice v4"
+                  x="711" y="96"
+                  width="4" height="24" rx="2"/>
+
+            <rect class="voice v2"
+                  x="719" y="102"
+                  width="4" height="12" rx="2"/>
+
+        </g>
+
+        <g fill="none" stroke="#71717a" stroke-width="1">
+
+            <path d="M555 74H577V52H615"/>
+            <path d="M797 52H835V74H857"/>
+            <path d="M555 142H577V164H615"/>
+            <path d="M797 164H835V142H857"/>
+
+            <path d="M568 108H611"/>
+            <path d="M801 108H844"/>
+
+        </g>
+
+        <g fill="#a1a1aa" class="twinkle">
+            <circle cx="568" cy="108" r="2"/>
+            <circle cx="844" cy="108" r="2"/>
+        </g>
+
+        <text x="706" y="206"
+              text-anchor="middle"
+              fill="#71717a"
+              font-size="10"
+              letter-spacing="1.5"
+              class="mono">04 / VOICE INTERFACE</text>
+
+    </g>
+
+    <rect x="1" y="1"
+          width="898" height="218" rx="24"
+          fill="none"
+          stroke="url(#edge)"
+          stroke-width="1.2"/>
+
+</svg>
